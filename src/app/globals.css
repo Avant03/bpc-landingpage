@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800;900&display=swap');
+
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-bpc-orange: #F97316;
+  --color-bpc-orange-dark: #EA580C;
+  --color-bpc-orange-darker: #C2410C;
+  --color-bpc-amber: #FBBF24;
+  --color-bpc-cream: #FDF7F2;
+  --color-bpc-warm-gray: #FDF7F2;
+  --color-bpc-navy: #0F172A;
+  --color-bpc-slate: #475569;
+  --color-bpc-muted: #94A3B8;
+  --font-display: "Figtree", sans-serif;
+  --font-sans: "Figtree", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-bpc-cream text-bpc-slate font-sans antialiased;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Dark mode palette */
+.dark body {
+  background-color: #182236;
+  color: #cbd5e1;
+}
+
+.dark .bg-bpc-cream,
+.dark .bg-bpc-warm-gray {
+  background-color: #182236;
+}
+
+.dark .bg-white {
+  background-color: #232f49;
+}
+
+.dark .bg-white\/90 {
+  background-color: rgb(35 47 73 / 0.9);
+}
+
+.dark .bg-stone-50,
+.dark .bg-stone-100 {
+  background-color: #2a3852;
+}
+
+.dark .bg-stone-50\/80 {
+  background-color: rgb(42 56 82 / 0.8);
+}
+
+.dark .bg-stone-200\/80 {
+  background-color: rgb(51 65 90 / 0.8);
+}
+
+.dark .bg-gray-100,
+.dark .bg-gray-200 {
+  background-color: #2a3852;
+}
+
+.dark .bg-orange-50,
+.dark .bg-orange-50\/60,
+.dark .bg-orange-50\/80,
+.dark .bg-orange-100 {
+  background-color: rgb(249 115 22 / 0.12);
+}
+
+.dark .text-bpc-navy {
+  color: #f8fafc;
+}
+
+.dark .text-bpc-slate {
+  color: #cbd5e1;
+}
+
+.dark .text-bpc-muted {
+  color: #94a3b8;
+}
+
+.dark .text-stone-700 {
+  color: #e2e8f0;
+}
+
+.dark .text-stone-600 {
+  color: #cbd5e1;
+}
+
+.dark .text-stone-500,
+.dark .text-stone-400 {
+  color: #94a3b8;
+}
+
+.dark .text-gray-600,
+.dark .text-gray-500,
+.dark .text-gray-400 {
+  color: #94a3b8;
+}
+
+.dark .border-stone-100,
+.dark .border-gray-100,
+.dark .border-gray-200 {
+  border-color: #2e3c58;
+}
+
+
+.section-rule {
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #F97316;
+  margin-bottom: 1.5rem;
+}
